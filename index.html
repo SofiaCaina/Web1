@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio para Aprender HTML</title>
+</head>
+
+<body style="background-color:#bd99dc; font-family:Arial, sans-serif;">
+
+    <!-- HEADER -->
+    <header style="text-align:center;">
+        <h1 style="color:#310631;">ESTE ES UN SITIO PARA APRENDER HTML</h1>
+        <p style="font-size:110%;">Da tus primeros pasos en el mundo FrontEnd</p>
+        <nav>
+            <a href="#inicio">Inicio</a><br>
+            <a href="#tutorial">Tutorial</a><br>
+            <a href="#academias">Academias</a><br>
+            <a href="#registro">Registro</a>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main id="inicio">
+
+        <!-- Tutorial -->
+        <section id="tutorial">
+            <h2 style="text-align:center;">Tutorial de inicio</h2>
+            <figure style="text-align:center;">
+                <img src="https://media.licdn.com/dms/image/v2/D5612AQFMxThwQn7HZg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1697274440798?e=2147483647&v=beta&t=QLEHZgio8uRKebsNCrjEdh3rOvVmSUa7dSYgzCPBxBo" width="1280" height="720" alt="imagen decorativa">                <figcaption>HTML5: estándar para estructurar páginas web</figcaption>
+            </figure>
+            <p style="text-align:center;">
+                Comienza aquí y mira un recurso introductorio:
+                <a href="https://www.youtube.com/feed/yt">Ver video tutorial</a>
+            </p>
+        </section>
+
+        <!-- Academias -->
+        <section id="academias">
+            <h2 style="text-align:center;">Academias recomendadas</h2>
+
+            <!-- ONLINE -->
+            <article style="display:inline-block; width:45%; vertical-align:top;">
+                <h3 style="text-align:center;">Online</h3>
+                <ol>
+                    <li><img src="platzi.jpg" width="20" height="20" alt="Logo Platzi"> <a href="https://platzi.com/buscar/?search=html%20y%20css">Platzi</a></li>
+                    <li><img src="udemy.png" width="20" height="20" alt="Logo Udemy"> <a href="https://www.udemy.com/course/introduccion-html-y-css/">Udemy</a></li>
+                    <li><img src="coursera.png" width="20" height="20" alt="Logo Coursera"> <a href="https://www.coursera.org/learn/html-and-css-in-depth">Coursera</a></li>
+                </ol>
+            </article>
+
+            <!-- PRESENCIALES -->
+            <article style="display:inline-block; width:45%; vertical-align:top;">
+                <h3 style="text-align:center;">Presenciales</h3>
+                <ul>
+                    <li><img src="Ucompensar.jpg" width="20" height="20" alt="Logo Ucompensar"> <a href="https://ucompensar.edu.co/programas/ingenieria-de-software-bogota-nueva/">Ucompensar</a></li>
+                    <li><img src="Sena.png" width="20" height="20" alt="Logo SENA"> <a href="https://senaportal.com/tecnico-en-programacion-de-software/">SENA</a></li>
+                    <li><img src="Salle.jpg" width="20" height="20" alt="Logo La Salle"> <a href="https://www.lasalle.edu.co/">U. La Salle</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Aside -->
+        <aside style="border:1px solid #e5e7eb; padding:10px; margin:20px;">
+            <h2>Artículos relacionados</h2>
+            <ul>
+                <li><a href="https://devcamp.es/para-que-sirve-el-html/">¿Qué es HTML?</a></li>
+                <li><a href="https://developer.mozilla.org/es/docs/Web/HTML">Documentación en MDN</a></li>
+                <li><a href="https://www.w3schools.com/html/">Guía rápida de etiquetas</a></li>
+            </ul>
+        </aside>
+
+        <!-- Details -->
+        <details style="margin:20px;">
+            <summary>Dato útil</summary>
+            <p>HTML es un lenguaje de <strong>marcado</strong>; su objetivo es organizar el contenido (títulos, párrafos, imágenes, enlaces).</p>
+        </details>
+
+        <!-- FORMULARIO DE REGISTRO -->
+        <section id="registro" style="text-align:center; margin:20px;">
+            <h2>Regístrate para recibir más información</h2>
+            <form action="#" method="post" style="display:inline-block; text-align:left; padding:20px; background:#fff; border-radius:10px;">
+                
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" style="width:100%; max-width:320px;"><br><br>
+
+                <label for="correo">Correo:</label><br>
+                <input type="email" id="correo" name="correo" style="width:100%; max-width:320px;"><br><br>
+
+                <label for="telefono">Teléfono:</label><br>
+                <input type="tel" id="telefono" name="telefono" style="width:100%; max-width:320px;"><br><br>
+
+                <label for="ciudad">Ciudad:</label><br>
+                <select id="ciudad" name="ciudad" style="width:100%; max-width:320px;">
+                    <option value="bogota">Bogotá</option>
+                    <option value="medellin">Medellín</option>
+                    <option value="cali">Cali</option>
+                    <option value="barranquilla">Barranquilla</option>
+                    <option value="cartagena">Cartagena</option>
+                </select><br><br>
+
+                <label for="comentarios">Comentarios:</label><br>
+                <textarea id="comentarios" name="comentarios" style="width:100%; max-width:320px; height:100px;"></textarea><br><br>
+
+                <input type="checkbox" id="acepta" name="acepta">
+                <label for="acepta">Acepto recibir correos</label><br><br>
+
+                <input type="submit" value="Registrarme">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer style="text-align:center; margin-top:20px; background:#f1f1f1; padding:10px;">
+        <p>© 2025 Sitio para Aprender HTML</p>
+        <p>Contacto: aprenderhtml@correo.com</p>
+    </footer>
+
+</body>
+</html>
